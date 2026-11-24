@@ -1,8 +1,8 @@
 # JJSpectre
-# ITSC 1212 – Project 2, UNC Charlotte (Fall 2026)
+# Coursework project, UNC Charlotte (Fall 2026)
 #
 # Customer Rating Collector
-# Collects five customer ratings (1 to 5 stars) for a NinerTech product,
+# Collects five customer ratings (1 to 5 stars) for a product,
 # draws a diagram of how the ratings are spread out, and uses a set of rules
 # to categorize the product and recommend what the team should do next.
 
