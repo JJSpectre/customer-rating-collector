@@ -2,7 +2,7 @@
 
 A Python tool that takes five customer ratings (1 to 5 stars) for a product, draws a text bar chart of how the ratings are spread out, and uses a clear set of rules to categorize the product and recommend what the team should do next.
 
-Built as a project for an introductory programming course at UNC Charlotte. The scenario: a feedback team was reviewing ratings by hand, and different people were making different calls from the same numbers. This program applies the same rules every time.
+Built as a Python practice project. The scenario: a feedback team was reviewing ratings by hand, and different people were making different calls from the same numbers. This program applies the same rules every time.
 
 ## How to run it
 
