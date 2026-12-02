@@ -1,5 +1,4 @@
 # JJSpectre
-# Coursework project, UNC Charlotte (Fall 2026)
 #
 # Customer Rating Collector
 # Collects five customer ratings (1 to 5 stars) for a product,
